@@ -1,0 +1,40 @@
+ul {
+  background-color: rgb(247, 182, 205);
+  border-radius: 12px;
+  margin: 0em;
+  padding: 0.5em 1.5em; /* keep one padding value */
+  display: flex;
+  list-style-type: none;
+  margin-right: 5%;
+  gap: 10px;
+  font-size: 15px;
+  border: 2px solid rgb(249, 107, 237);
+  font-family: "Times New Roman", Times, serif;
+}
+
+img {
+  width: 90%;
+  display: block;
+  margin: auto;
+}
+
+h1 {
+  background-color: rgb(247, 182, 205);
+  border: 2px solid rgb(249, 107, 237);
+  border-radius: 12px;
+  padding: 10px 20px;
+}
+
+h1,
+h2,
+p,
+header ul {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+h1,
+h2 {
+  font-weight: bold;
+}

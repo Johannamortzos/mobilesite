@@ -1,0 +1,36 @@
+body {
+  background-color: rgb(239, 207, 207);
+  margin: 5%;
+}
+section {
+  background-color: rgb(186, 186, 240);
+}
+p {
+  background-color: rgb(236, 147, 236);
+}
+section {
+  border: 3px solid;
+  margin: 3em;
+  padding: 0.5em;
+}
+h1 {
+  background-color: rgb(243, 188, 168);
+  color: rgb(121, 121, 243);
+}
+h1 {
+  border: 3px solid;
+  border-color: black;
+  border-style: groove;
+}
+h2 {
+  background-color: rgb(240, 179, 157);
+  color: rgb(128, 128, 237);
+}
+* {
+  margin: 1%;
+  padding: 1%;
+}
+h1,
+h2 {
+  margin: 0%;
+}
